@@ -1,0 +1,13 @@
+# Instalar Flutter
+git clone https://github.com/flutter/flutter.git
+export PATH="$PATH:/workspaces/codespaces-blank/flutter/bin"
+
+# Criar o app
+flutter create gourmet_gestor
+cd gourmet_gestor
+
+# Instalar dependências
+flutter pub get
+
+# Gerar APK
+flutter build apk --release
